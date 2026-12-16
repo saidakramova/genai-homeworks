@@ -1,0 +1,21 @@
+{
+  "lesson": "GenAI Basics • L03",
+  "model": "gemini-3.5-flash-lite",
+  "track_a_structured_output": {
+    "category": "billing",
+    "urgent": true,
+    "amount_usd": 450.0
+  },
+  "track_a_tokens": {
+    "input": 31,
+    "output": 31,
+    "thinking": 0
+  },
+  "track_b_task": "Summarize the video in 5 bullet points and suggest 3 better titles (under 60 characters).",
+  "track_b_output": "Here is the summary and suggested titles based strictly on the transcript provided:\n\n**Summary (5 Bullet Points)**\n* The production database experienced a 47-minute outage last Tuesday due to connection pool saturation in the primary PostgreSQL cluster.\n* The root cause was an unindexed query in release v2.14 that performed a full table scan on the orders table.\n* Active connections hit the 500 max limit within 3 minutes, causing connection timeouts and triggering the circuit breaker for checkout services.\n* The incident was mitigated by terminating stuck queries, deploying an emergency hotfix with a composite B-tree index, and increasing PgBouncer connection limits.\n* Key preventative lessons include enforcing CI/CD query linting, adding automated alerts for high connection pool utilization, and requiring database reviews for new query paths.\n\n**Suggested Titles (Under 60 Characters)**\n1. PostgreSQL Outage Post-Mortem: 47-Minute Downtime\n2. Analyzing Our 47-Minute Database Outage\n3. Database Outage Post-Mortem & Root Cause Analysis",
+  "track_b_tokens": {
+    "input": 393,
+    "output": 225,
+    "thinking": 0
+  }
+}
